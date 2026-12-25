@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://supplyscope.streamlit.app"><img src="https://img.shields.io/badge/Try_my_AI_live-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Try my AI live" /></a>
   <a href="https://ranjith-a-r.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ranjith-a-r"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@R-Square_LABs"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
@@ -43,7 +44,7 @@ I'm a software engineer who builds AI applications in Python. I care most about 
 | Answers from your documents | A search that finds the right passage and names the file it came from |
 | Something people can use | A working app with chat and memory, not a notebook |
 
-<sub>📎 <b>Source:</b> <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/blob/main/Dataset/gemini_planner.py">the planner</a> · <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/blob/main/Dataset/Document_Intelligence/document_qa_engine.py">the document engine</a> · <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/blob/main/app.py">the app</a></sub>
+<sub>📎 <b>Source:</b> <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/blob/main/Dataset/gemini_planner.py">the planner</a> · <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/blob/main/Dataset/Document_Intelligence/document_qa_engine.py">the document engine</a> · <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/blob/main/app.py">the app</a> · <a href="https://supplyscope.streamlit.app">try it live</a></sub>
 
 </details>
 
