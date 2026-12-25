@@ -11,7 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://supplyscope.streamlit.app"><img src="https://img.shields.io/badge/Try_my_AI_live-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Try my AI live" /></a>
   <a href="https://ranjith-a-r.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ranjith-a-r"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@R-Square_LABs"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
