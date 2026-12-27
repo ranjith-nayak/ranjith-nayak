@@ -27,7 +27,7 @@
 <summary><b>💬 Who are you?</b></summary>
 <br>
 
-I'm a software engineer who builds AI applications in Python. I care most about the part many demos skip: making sure you can check the answer.
+I'm a software engineer who builds AI applications in Python and TypeScript. I care most about the part many demos skip: making sure you can check the answer.
 
 <sub>📎 <b>Source:</b> <a href="https://github.com/ranjith-nayak?tab=repositories">my code</a></sub>
 
@@ -75,6 +75,9 @@ Model   explains the result         using only what the code returned
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MCP-10202E?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP" />
   <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API" />
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&amp;logo=pydantic&amp;logoColor=white" alt="Pydantic" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" />
@@ -83,9 +86,9 @@ Model   explains the result         using only what the code returned
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
 </p>
 
-**In practice:** LLM apps, structured output, retrieval (RAG), grounded answers and conversation memory.
+**In practice:** LLM apps, AI agents, MCP tools, structured output, retrieval (RAG), grounded answers and conversation memory.
 
-<sub>📎 <b>Source:</b> <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/blob/main/requirements.txt">requirements.txt</a> and <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/tree/main/SQL">the SQL</a>, because a skills list should be checkable too</sub>
+<sub>📎 <b>Source:</b> <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/blob/main/requirements.txt">requirements.txt</a>, <a href="https://github.com/ranjith-nayak/ToolSmith/blob/main/package.json">package.json</a> and <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/tree/main/SQL">the SQL</a>, because a skills list should be checkable too</sub>
 
 </details>
 
@@ -93,10 +96,10 @@ Model   explains the result         using only what the code returned
 <summary><b>💬 What are you not good at yet?</b></summary>
 <br>
 
-- **FastAPI.** I'm learning it now, so my AI can run as a real service.
+- **Running AI in the cloud at scale.** My agent work runs on one computer today, not as a service for many users.
 - **Search by meaning.** My document search still matches keywords, so it can miss an answer worded differently.
 
-<sub>📎 <b>Source:</b> <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/blob/main/Dataset/Document_Intelligence/document_search.py">the search code</a>, limits included</sub>
+<sub>📎 <b>Source:</b> <a href="https://github.com/ranjith-nayak/SUPPLYSCOPE/blob/main/Dataset/Document_Intelligence/document_search.py">the search code</a> and <a href="https://github.com/ranjith-nayak/ToolSmith#limitations">ToolSmith's limitations</a></sub>
 
 </details>
 
